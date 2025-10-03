@@ -1,42 +1,204 @@
-#root {
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: 2rem;
-  text-align: center;
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #000;
+}
+
+.app {
+  display: flex;
+  justify-content: center; 
+  align-items: flex-start; 
+  min-height: 100vh;
+  width: 100%;
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed; 
+  color: #fff;
+  text-shadow: 1px 1px 2px #000;
+  position: relative;
+  padding: 40px 20px;
+  box-sizing: border-box;
 }
 
 .logo {
-  height: 6em;
-  padding: 1.5em;
-  will-change: filter;
-  transition: filter 300ms;
-}
-.logo:hover {
-  filter: drop-shadow(0 0 2em #646cffaa);
-}
-.logo.react:hover {
-  filter: drop-shadow(0 0 2em #61dafbaa);
+  position: absolute;
+  top: 20px;
+  right: 20px;
 }
 
-@keyframes logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.logo img {
+  height: 60px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  a:nth-of-type(2) .logo {
-    animation: logo-spin infinite 20s linear;
-  }
+.container {
+  width: 100%;
+  max-width: 1024px;
+
+  padding: 30px 40px;
+  border-radius: 12px;
+  box-sizing: border-box;
 }
 
-.card {
-  padding: 2em;
+.form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  align-items: center;
+  margin-top: 20px;
 }
 
-.read-the-docs {
-  color: #888;
+.form label {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 16px;
 }
+
+.form input[type="number"] {
+  width: 90px;
+  padding: 5px;
+}
+
+button {
+  padding: 12px 20px;
+  border: none;
+  background: #2196f3;
+  color: white;
+  font-weight: bold;
+  border-radius: 6px;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+button:hover {
+  background: #1976d2;
+}
+
+.results {
+  margin-top: 25px;
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.number {
+  font-size: 32px;
+  font-weight: bold;
+  background: rgba(255, 255, 255, 0.2);
+  padding: 12px 24px;
+  border-radius: 8px;
+  min-width: 80px;
+  text-align: center;
+}
+
+
+
+.generator-block {
+  margin-top: 80px; 
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.6);
+  padding: 30px;
+}
+
+.form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 25px;
+}
+
+.results {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.number {
+  font-size: 32px;
+  font-weight: bold;
+  background: rgba(255, 255, 255, 0.2);
+  padding: 12px 24px;
+  border-radius: 8px;
+  min-width: 80px;
+  text-align: center;
+}
+
+.form input[type="number"] {
+  width: 140px;       
+  padding: 10px 12px; 
+  font-size: 16px;    
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background: #f9f9f9;
+  color: #000;
+}
+
+.form input {
+  font-size: 16px;
+}
+
+.form input[type="checkbox"] {
+  width: 18px;
+  height: 18px;
+}
+
+/* Убираем стандартные стрелки в Chrome/Edge/Safari */
+input[type=number]::-webkit-inner-spin-button, 
+input[type=number]::-webkit-outer-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+
+input[type=number] {
+  -moz-appearance: textfield;
+}
+
+.input-wrapper {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+.input-wrapper input {
+  width: 140px;
+  padding: 10px 35px 10px 12px; 
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background: #f9f9f9;
+  color: #000;
+}
+
+.input-wrapper .spinner {
+  position: absolute;
+  right: 8px;
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+}
+
+.input-wrapper .spinner div {
+  width: 16px;
+  height: 12px;
+  text-align: center;
+  line-height: 12px;
+  font-size: 14px;
+  background: #eee;
+  border-radius: 2px;
+  margin: 1px 0;
+  user-select: none;
+}
+
+.input-wrapper .spinner div:hover {
+  background: #ddd;
+}
+
+
+
+
